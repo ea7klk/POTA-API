@@ -26,7 +26,7 @@ spec:
         - name: registry-credentials
       containers:
         - name: pota-api
-          image: ghcr.io/ea7klk/pota-api@sha256:ffe1f694e602d0c063745a1ee6e6601c64e629c9d8ed27b5d94c26bd87be6d6b
+          image: ghcr.io/ea7klk/pota-api@sha256:470fe37f6a98c72bb29a9e29fdfd4d658b46ebb0530bfdd51f6e4b2ded9def86
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
