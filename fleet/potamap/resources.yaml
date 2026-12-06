@@ -47,7 +47,7 @@ spec:
             - name: REDIS_TIMEOUT_MS
               value: "2000"
             - name: OVERPASS_URL
-              value: https://api.spainip.es/v1/overpass/interpreter
+              value: https://overpass-next.ea7klk.es/api/interpreter
             - name: OVERPASS_TIMEOUT_MS
               value: "180000"
             - name: OVERPASS_CACHE_TTL_MS
