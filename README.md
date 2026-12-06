@@ -35,7 +35,8 @@ Configuration is available through environment variables:
 - `SPOTS_CACHE_TTL_MS` (default `45000`, 45 seconds)
 - `REDIS_URL` (optional; Fleet uses `redis://pota-redis:6379`)
 - `REDIS_TIMEOUT_MS` (default `2000`)
-- `OVERPASS_URL` (default `https://api.spainip.es/v1/overpass/interpreter`)
+- `OVERPASS_URL` (default `https://overpass-next.ea7klk.es/api/interpreter` — the
+  overpass-nextgen shim; it serves the tag-only reference query directly)
 - `OVERPASS_TIMEOUT_MS` (default `180000`)
 - `OVERPASS_CACHE_TTL_MS` (default `43200000`, 12 hours)
 - `OVERPASS_LOCK_TTL_MS` (default `300000`, five minutes)
